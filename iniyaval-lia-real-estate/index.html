@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="Explore selected plots, villas, apartments and commercial properties in Tiruchirappalli with Iniyaval Lia.">
+  <title>Iniyaval Lia | Real Estate & Investment Advisor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span>Thoughtful property choices. Confident decisions.</span><a href="tel:+919000000000">Call: +91 90000 00000</a></div></div>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top"><span class="brand-mark">IL</span><span><strong>Iniyaval Lia</strong><small>REAL ESTATE & ADVISORY</small></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><i></i><i></i><i></i></button>
+      <nav class="nav-links">
+        <a href="#home">Home</a><a href="#properties">Properties</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact" class="nav-cta">Let's Talk <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">YOUR PROPERTY JOURNEY, MADE CLEAR</p>
+        <h1>Find a place to<br><em>belong and grow.</em></h1>
+        <p class="hero-copy">Thoughtfully selected real estate opportunities across Tiruchirappalli — from your first plot to your next investment.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#properties">Explore Properties <span>↗</span></a><a class="text-link light-link" href="#about">Meet your advisor <span>→</span></a></div>
+      </div>
+      <div class="hero-note"><span class="note-line"></span><span>LOCAL INSIGHT · PERSONAL GUIDANCE</span></div>
+    </section>
+
+    <section class="search-section">
+      <div class="container search-panel">
+        <div class="search-intro"><span class="eyebrow">START YOUR SEARCH</span><h2>What are you looking for?</h2></div>
+        <form class="property-search" id="searchForm">
+          <label>Property type<select id="typeFilter"><option value="all">All property types</option><option value="plot">Residential plots</option><option value="villa">Villas</option><option value="flat">Apartments</option><option value="commercial">Commercial</option><option value="land">Agricultural land</option></select></label>
+          <label>Purpose<select id="statusFilter"><option value="all">Buy or rent</option><option value="sale">For sale</option><option value="rent">For rent</option></select></label>
+          <label>Location<select id="locationFilter"><option value="all">All locations</option><option>Pachakudi</option><option>Srirangam</option><option>Annamalai Nagar</option><option>Panjapur</option><option>Thillai Nagar</option><option>Mannachanallur</option></select></label>
+          <button class="btn btn-navy search-btn" type="submit">Find Properties <span>→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section properties-section" id="properties">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">CURATED OPPORTUNITIES</p><h2>Properties worth <em>considering.</em></h2><p class="section-copy">Explore a selection of residential, commercial and land opportunities in and around Trichy.</p></div>
+          <a class="text-link" href="#contact">Need help choosing? <span>↗</span></a>
+        </div>
+        <div class="filter-row"><div class="results-count" id="resultsCount">Showing all properties</div><div class="quick-filters"><button class="chip active" data-quick="all">All</button><button class="chip" data-quick="sale">For Sale</button><button class="chip" data-quick="rent">For Rent</button><button class="chip" data-quick="featured">Featured</button></div></div>
+        <div class="property-grid" id="propertyGrid"></div>
+        <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>No matching properties</h3><p>Try changing your filters or contact us for help finding the right property.</p><button class="btn btn-outline" id="resetFilters">Clear filters</button></div>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1100" alt="Elegant modern home interior"><div class="visual-caption"><strong>Local knowledge.</strong><span>Personal attention.</span></div></div>
+        <div class="about-copy"><p class="eyebrow">A MORE PERSONAL APPROACH</p><h2>Property decisions deserve <em>care and clarity.</em></h2><p>I'm Iniyaval Lia, a real estate professional focused on helping people explore property opportunities with confidence. Whether you're searching for a home, a plot or a commercial space, the process should feel informed and straightforward.</p><p>From understanding your needs to arranging a property visit, you'll have a point of contact at every step.</p><a class="btn btn-navy" href="#contact">Connect with Lia <span>↗</span></a><div class="signature">Iniyaval Lia <small>REAL ESTATE · TRICHY</small></div></div>
+      </div>
+    </section>
+
+    <section class="services-section section" id="services">
+      <div class="container"><div class="center-heading"><p class="eyebrow">HOW I CAN HELP</p><h2>Guidance at every <em>step.</em></h2><p class="section-copy">A considered approach to finding, evaluating and moving forward with property.</p></div>
+        <div class="service-grid">
+          <article class="service-card"><span class="service-number">01</span><div class="service-icon">⌂</div><h3>Buy a Property</h3><p>Shortlist homes, plots and investment opportunities based on your goals and budget.</p></article>
+          <article class="service-card"><span class="service-number">02</span><div class="service-icon">⌖</div><h3>Sell with Confidence</h3><p>Present your property clearly and connect with people looking for the right opportunity.</p></article>
+          <article class="service-card"><span class="service-number">03</span><div class="service-icon">▤</div><h3>Rent & Commercial</h3><p>Explore suitable rental homes, office spaces and commercial property options.</p></article>
+          <article class="service-card"><span class="service-number">04</span><div class="service-icon">◇</div><h3>Investment Guidance</h3><p>Compare location, property type and available information before making a decision.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><p class="eyebrow light">LET'S FIND YOUR NEXT MOVE</p><h2>Have a property<br><em>in mind?</em></h2><p>Tell me what you're looking for. I'll get in touch to understand your requirements and discuss the next steps.</p><div class="contact-details"><a href="tel:+919000000000"><span>CALL</span>+91 90000 00000</a><a href="mailto:info@iniyavallia.com"><span>EMAIL</span>info@iniyavallia.com</a><p><span>OFFICE</span>Your office address, Tiruchirappalli - 620001</p></div></div>
+        <form class="contact-form" id="enquiryForm"><h3>Send an enquiry</h3><p>Share a few details and I'll reach out.</p><div class="form-row"><label>Your name<input name="name" required placeholder="Enter your name"></label><label>Phone number<input name="phone" required type="tel" pattern="[0-9+() -]{8,}" placeholder="+91"></label></div><label>Email address<input name="email" type="email" placeholder="you@example.com"></label><label>I'm interested in<select name="interest"><option>Buying a property</option><option>Selling a property</option><option>Renting a property</option><option>Investment guidance</option></select></label><label>Message<textarea name="message" rows="3" placeholder="Tell me about your requirements..."></textarea></label><button class="btn btn-gold" type="submit">Send via WhatsApp <span>↗</span></button><small class="form-note">Your enquiry will open in WhatsApp for you to send.</small></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="#top"><span class="brand-mark">IL</span><span><strong>Iniyaval Lia</strong><small>REAL ESTATE & ADVISORY</small></span></a><p>Thoughtful property choices.<br>Confident decisions.</p><div class="footer-social"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="Google Business Profile">G</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Iniyaval Lia. All rights reserved.</span><span>Real estate guidance in Tiruchirappalli</span><a href="#top">Back to top ↑</a></div></footer>
+  <a class="floating-whatsapp" id="floatingWhatsapp" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">◉</a>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/config.js"></script><script src="js/script.js"></script>
+</body>
+</html>
